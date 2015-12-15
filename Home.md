@@ -67,7 +67,7 @@ The Starbound VLQ decoding algorithm:
 int readSVLQ(char data[]) {
  int result;
  int i;
- while (i++) {
+ while (++i) {
   result = (value << 7) | (data[i] & 0x7f);
   if ( (data[i] & 0x80) == 0 ) {
    break;
