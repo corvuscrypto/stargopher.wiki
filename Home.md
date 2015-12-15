@@ -27,35 +27,35 @@ This is a compiled list of the packet types. This is the culmination of the work
 
 Packet ID | Packet Type | Packet ID | Packet Type
 :-------: | ----------- | :-------: | -----------
-0 | Protocol Version | 29 | UpdateTileProtection
-1 | ServerDisconnect | 30 | ModifyTileList
-2 | ConnectSuccess | 31 | DamageTileGroup
-3 | ConnectFailure | 32 | CollectLiquid
-4 | HandshakeChallenge | 33 | RequestDrop
-5 | ChatReceived | 34 | SpawnEntity
-6 | TimeUpdate | 35 | EntityInteract
-7 | CelestialResponse | 36 | ConnectWire
-8 | PlayerWarpResult | 37 | DisconnectAllWires
-9 | ClientConnect | 38 | OpenContainer
-10 | ClientDisconnectRequest | 39 | CloseContainer
-11 | HandshakeResponse | 40 | ContainerSwap
-12 | PlayerWarp | 41 | ItemApplyInContainer
-13 | FlyShip | 42 | ContainerStartCrafting
-14 | ChatSent | 43 | ContainerStopCrafting
-15 | CelestialRequest | 44 | BurnContainer
-16 | ClientContextUpdate | 45 | ClearContainer
-17 | WorldStart | 46 | WorldClientStateUpdate
-18 | WorldStop | 47 | EntityCreate
-19 | CentralStructureUpdate | 48 | EntityUpdate
-20 | TileArrayUpdate | 49 | EntityDestroy
-21 | TileUpdate | 50 | HitRequest
-22 | TileLiquidUpdate | 51 | DamageRequest
-23 | TileDamageUpdate | 52 | DamageNotification
-24 | TileModificationFailure | 53 | EntityMessage
-25 | GiveItem | 54 | EntityMessageResponse
-26 | ContainerSwapResult | 55 | UpdateWorldProperties
-27 | EnvironmentUpdate | 56 | HeartbeatUpdate
-28 | EntityInteractResult
+0 | Protocol Version | 29 | Update Tile Protection
+1 | Server Disconnect | 30 | Modify Tile List
+2 | Connect Success | 31 | Damage Tile Group
+3 | Connect Failure | 32 | Collect Liquid
+4 | Handshake Challenge | 33 | Request Drop
+5 | Chat Received | 34 | Spawn Entity
+6 | Time Update | 35 | Entity Interact
+7 | Celestial Response | 36 | Connect Wire
+8 | Player Warp Result | 37 | Disconnect All Wires
+9 | Client Connect | 38 | Open Container
+10 | Client Disconnect Request | 39 | Close Container
+11 | Handshake Response | 40 | Container Swap
+12 | Player Warp | 41 | Item Apply In Container
+13 | Fly Ship | 42 | Container Start Crafting
+14 | Chat Sent | 43 | Container Stop Crafting
+15 | Celestial Request | 44 | Burn Container
+16 | Client Context Update | 45 | Clear Container
+17 | World Start | 46 | World Client StateUpdate
+18 | World Stop | 47 | Entity Create
+19 | Central Structure Update | 48 | Entity Update
+20 | Tile Array Update | 49 | Entity Destroy
+21 | Tile Update | 50 | Hit Request
+22 | Tile Liquid Update | 51 | Damage Request
+23 | Tile Damage Update | 52 | Damage Notification
+24 | Tile Modification Failure | 53 | Entity Message
+25 | Give Item | 54 | EntityMessageResponse
+26 | Container SwapResult | 55 | Update World Properties
+27 | Environment Update | 56 | Heartbeat Update
+28 | Entity Interact Result
 
 
 
